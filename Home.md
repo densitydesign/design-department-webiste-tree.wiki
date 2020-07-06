@@ -1,5 +1,5 @@
 #Menu
-* [Il diaprtimento]
+* [[Il diaprtimento]]
  * [Servizi amministrativi]
  * [Campus]
 * [Linee di ricerca]
