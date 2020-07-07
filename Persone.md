@@ -1,0 +1,25 @@
+[pagina attuale](http://www.dipartimentodesign.polimi.it/personale/personale-docente)
+
+Non mi è chiaro se facciamo un unico menù per amministrativi e non filtrabile o due sezioni diverse come ora.
+
+Per ogni persona, una scheda definita in parte da dati provenienti dalle API di ateneo, in parte da dati su DB interno.
+
+* Immagine 🐝
+* Nome 🐝
+* Cognome 🐝
+* Qualifica 🐝
+* Telefono 🐝
+* Email 🐝
+* Link ORCID 🐝
+* Link pagina ateneo Ceda 🐝
+* Pubblicazioni ➡ Link IRIS 🐝
+* Didattica (Corsi per l'A.A. corrente) 🐝
+* Settore Scientifico Disciplinare 🐝
+* Incarichi e struttura (sia per personale tecnico amministrativo che faculty) 🐝
+* Ciclo (per dottorandi) 🐝
+* Sezione (se disponibile in anagrafica) ☁️,⚡ scheda sezione
+* Gruppi di ricerca ☁️,⚡ scheda gruppo di ricerca
+* Progetti ☁️,⚡ scheda progetto
+* Laboratori ☁️,⚡ scheda laboratorio
+* Linee di ricerca (?) ☁️,⚡ scheda linea ricerca
+
