@@ -16,8 +16,6 @@ Per ogni lab, una *pagina* a sè con:
 * Immagine/video di copertina
 * descrizione
 
-prova
-
-# Laboratori per la Ricerca
+## Laboratori per la Ricerca
 
 Non mi è chiarissimo cosa intendiamo, servono esempi per capire cosa mettiamo
