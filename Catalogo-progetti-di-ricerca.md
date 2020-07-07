@@ -1,0 +1,1 @@
+[Pagina attuale](http://www.dipartimentodesign.polimi.it/ricerca/catalogo-ricerche)
