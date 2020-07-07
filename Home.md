@@ -1,5 +1,6 @@
 # Menu
-* [[Il dipartimento]]
+* [[Il dipartimento (presentazione)]]
+	* [[Organizzazione]]
 	* [[Servizi amministrativi]]
 	* [[Campus]]
 * [[Linee di ricerca]]
