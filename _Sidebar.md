@@ -2,7 +2,7 @@
 	* [[Organizzazione]]
 	* [[Servizi amministrativi]]
 	* [[Campus]]
-* [[Linee di ricerca]]
+* [[Linee di ricerca]]☁️
 	* [[Catalogo progetti di ricerca]] 🐝☁️
 	* [[Gruppi di ricerca]] ☁️
 * [[Sistema laboratori]] ☁️
