@@ -36,4 +36,5 @@ Per ogni persona, una scheda definita in parte da dati provenienti dalle API di 
 * Laboratori ☁️,⚡ scheda laboratorio
 * Linee di ricerca (?) ☁️,⚡ scheda linea ricerca
 * Descrizione estesa, stile blog post (testo + immagini) ☁️
+* Post collegati (?) ad esempio conosci chi fa ricerca, news, ecc ☁️
 
