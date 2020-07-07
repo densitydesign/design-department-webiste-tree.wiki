@@ -7,3 +7,4 @@ Da rivedere, io farei le linee di ricerca come dei moduli definiti da:
 * Immagine rappresentativa
 * Link se disponibile
 * collegamento a persone che ne fanno parte (da vedere)
+* collegamento a progetti di ricerca ??
