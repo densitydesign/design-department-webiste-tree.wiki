@@ -8,6 +8,7 @@ Per ogni persona, una scheda definita in parte da dati provenienti dalle API di 
 * Nome 🐝
 * Cognome 🐝
 * Qualifica 🐝
+* Macro-gruppo (Personale tecnico, personale docente) 🐝
 * Telefono 🐝
 * Email 🐝
 * Link ORCID 🐝
