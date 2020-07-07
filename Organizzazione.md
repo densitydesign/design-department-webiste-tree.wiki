@@ -5,6 +5,12 @@
 ### Sezioni
 [Pagina attuale](http://www.dipartimentodesign.polimi.it/ricerca/le-sezioni) 
 
+* Nome
+* Descrizione
+* collegamento a persone che ne fanno parte (?)
+
+Andrebbe popolata automaticamente in base ai dati nelle persone, o vicceversa?
+
 ### Commissione scientifica
 
 ### Coordinamento Laboratori
