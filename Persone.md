@@ -12,8 +12,20 @@ Per ogni persona, una scheda definita in parte da dati provenienti dalle API di 
 * Email 🐝
 * Link ORCID 🐝
 * Link pagina ateneo Ceda 🐝
-* Pubblicazioni ➡ Link IRIS 🐝
+* Pubblicazioni 🐝
+	* Titolo 🐝
+	* Tipo 🐝
+	* Anno 🐝
+	* DOI 🐝
+	* Link IRIS handle 🐝
 * Didattica (Corsi per l'A.A. corrente) 🐝
+	* Titolo 🐝
+	* Scuola 🐝
+	* Livello 🐝
+	* Tipo 🐝
+	* CFU 🐝
+	* Semestre 🐝
+	* Link su Ceda 🐝
 * Settore Scientifico Disciplinare 🐝
 * Incarichi e struttura (sia per personale tecnico amministrativo che faculty) 🐝
 * Ciclo (per dottorandi) 🐝
