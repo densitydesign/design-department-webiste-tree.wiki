@@ -11,5 +11,6 @@ Non mi è chiaro cosa le API ci passeranno
 * Immagine ☁️
 * responsabile ☁️,⚡ scheda persona
 * persone ☁️,⚡ scheda persona
+* Gruppi di ricerca ☁️,⚡ scheda persona (da verificare)
 * linee di ricerca ☁️,⚡ scheda linea ricerca
 * scheda approfondita (testo + immagini, stile blog post) ☁️
