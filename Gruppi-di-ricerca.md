@@ -1,4 +1,6 @@
-Al momento non esiste nella versione attuale del sito, possiamo immaginare delle schede di questo tipo:
+[Pagina attuale](http://www.dipartimentodesign.polimi.it/ricerca/laboratori-di-ricerca)
+
+Per ogni gruppo, una scheda così composta:
 
 * Nome ☁️
 * Logo/immagine ☁️
