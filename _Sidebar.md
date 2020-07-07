@@ -1,4 +1,4 @@
-[[home]]
+[[home]] 🏠
 * [[Il dipartimento (presentazione)]]
 	* [[Organizzazione]]
 	* [[Servizi amministrativi]]
