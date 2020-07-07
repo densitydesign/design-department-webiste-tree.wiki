@@ -22,4 +22,5 @@ Per ogni persona, una scheda definita in parte da dati provenienti dalle API di 
 * Progetti ☁️,⚡ scheda progetto
 * Laboratori ☁️,⚡ scheda laboratorio
 * Linee di ricerca (?) ☁️,⚡ scheda linea ricerca
+* Descrizione estesa, stile blog post (testo + immagini) ☁️
 
