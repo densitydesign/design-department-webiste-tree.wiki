@@ -2,9 +2,9 @@
 [Pagina attuale](http://www.dipartimentodesign.polimi.it/dip/organi-di-governo)
 
 ## Organi di supporto
-###Sezioni
+### Sezioni
 [Pagina attuale](http://www.dipartimentodesign.polimi.it/ricerca/le-sezioni) 
 
-###Commissione scientifica
+### Commissione scientifica
 
-###Coordinamento Laboratori
+### Coordinamento Laboratori
