@@ -10,3 +10,4 @@ Ogni progetto viene descritto in parte da dati provenienti dalle API di ateneo, 
 * responsabile ☁️,⚡ scheda persona
 * persone ☁️,⚡ scheda persona
 * linee di ricerca ☁️,⚡ scheda linea ricerca
+* scheda approfondita (testo + immagini, stile blog post) ☁️
