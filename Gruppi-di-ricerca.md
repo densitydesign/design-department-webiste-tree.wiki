@@ -4,7 +4,7 @@ Per ogni gruppo, una scheda così composta:
 
 * Nome ☁️
 * Logo/immagine ☁️
-* Persone ☁️,⚡ scheda persona
-* Ricerche ☁️,⚡ scheda ricerca
+* Persone ☁️,⚡ scheda persona [Chiedere a Deserti]
+* Ricerche ☁️,⚡ scheda ricerca [Chiedere a Deserti]
 * Link al sito ☁️
 * Descrizione estesa ☁️ (stile blog post, testo + immagini)
