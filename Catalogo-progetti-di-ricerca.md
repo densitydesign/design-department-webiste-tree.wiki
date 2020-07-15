@@ -12,5 +12,7 @@ Non mi è chiaro cosa le API ci passeranno
 * responsabile ☁️,⚡ scheda persona
 * persone ☁️,⚡ scheda persona
 * Gruppi di ricerca ☁️,⚡ scheda gruppo di ricerca (da verificare, lo prende diretto dalle persone, o altro?)
-* linee di ricerca ☁️,⚡ scheda linea ricerca
+* Partner
+* URL
+//
 * scheda approfondita (testo + immagini, stile blog post) ☁️
