@@ -23,19 +23,17 @@ Per ogni persona, una scheda definita in parte da dati provenienti dalle API di 
 * Didattica (Corsi per l'A.A. corrente) 🐝
 	* Titolo 🐝
 	* Scuola 🐝
+	* Corso di studio
 	* Livello 🐝
 	* Tipo 🐝
 	* CFU 🐝
 	* Semestre 🐝
 	* Link su Ceda 🐝
 * Settore Scientifico Disciplinare 🐝
-* Incarichi e struttura (sia per personale tecnico amministrativo che faculty) 🐝
 * Ciclo (per dottorandi) 🐝
-* Sezione (se disponibile in anagrafica) ☁️,⚡ scheda sezione
+* Sezione (se disponibile in anagrafica) ☁️
 * Gruppi di ricerca ☁️,⚡ scheda gruppo di ricerca
 * Progetti ☁️,⚡ scheda progetto
-* Laboratori ☁️,⚡ scheda laboratorio
-* Linee di ricerca (?) ☁️,⚡ scheda linea ricerca
-* Descrizione estesa, stile blog post (testo + immagini) ☁️
+* Descrizione estesa, stile blog post (testo) ☁️
 * Post collegati (?) ad esempio conosci chi fa ricerca, news, ecc ☁️
 
