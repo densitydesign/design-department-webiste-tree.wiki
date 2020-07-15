@@ -14,6 +14,7 @@ Per ogni persona, una scheda definita in parte da dati provenienti dalle API di 
 * Link ORCID 🐝
 * Link pagina ateneo Ceda 🐝
 * Pubblicazioni 🐝
+	* Se disponibile BIBTEX 🐝
 	* Titolo 🐝
 	* Tipo 🐝
 	* Anno 🐝
